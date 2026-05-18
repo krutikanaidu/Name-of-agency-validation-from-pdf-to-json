@@ -1,0 +1,1541 @@
+CONTRACTOR NAME VALIDATION REPORT
+====================================================================================================
+
+Total: 256   Exact: 204   Fuzzy: 52   No Match: 0
+
+  1. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Balaji Magasvargiy MSS Ltd Padali Kese
+     PDF   : Balaji Magasvargiy MSS Ltd Padali Kese
+     Voucher (JSON) : 2
+     PDF Page       : 1
+
+  2. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Azaruddin R Sayyad
+     PDF   : Azaruddin R Sayyad
+     Voucher (JSON) : 3
+     PDF Page       : 1
+
+  3. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Tushar Tanaji Chalke
+     PDF   : Tushar Tanaji Chalke
+     Voucher (JSON) : 4
+     PDF Page       : 1
+
+  4. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Aniket Ravindra Salunkhe
+     PDF   : Aniket Ravindra Salunkhe
+     Voucher (JSON) : 5
+     PDF Page       : 1
+
+  5. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ganesh Baban Bhise
+     PDF   : Ganesh Baban Bhise
+     Voucher (JSON) : 6
+     PDF Page       : 1
+
+  6. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Univatu India Ltd
+     PDF   : Univatu India Ltd
+     Voucher (JSON) : 7
+     PDF Page       : 1
+
+  7. ~ FUZZY MATCH  (Score: 98.25%)
+     JSON  : Siddharth MSS Ltd,Karandwadi
+     PDF   : Siddharth MSS Ltd, Karandwadi
+     Voucher (JSON) : 8
+     PDF Page       : 1
+
+  8. ~ FUZZY MATCH  (Score: 96.77%)
+     JSON  : K.M.Kanhere,Wai
+     PDF   : K.M.Kanhere,  Wai
+     Voucher (JSON) : 9
+     PDF Page       : 1
+
+  9. ~ FUZZY MATCH  (Score: 96.43%)
+     JSON  : Jaydatta Mss ltd, Goshatwadi
+     PDF   : Jaydatta Mss Itd, Goshatwadi
+     Voucher (JSON) : 16
+     PDF Page       : 1
+
+ 10. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Aniket Tanaji Gharal
+     PDF   : Aniket Tanaji Gharal
+     Voucher (JSON) : 19
+     PDF Page       : 1
+
+ 11. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Dilip Y.Patil
+     PDF   : Dilip Y.Patil
+     Voucher (JSON) : 20
+     PDF Page       : 1
+
+ 12. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shriram Mss Ltd Pimpode Bk
+     PDF   : Shriram Mss Ltd Pimpode Bk
+     Voucher (JSON) : 21
+     PDF Page       : 1
+
+ 13. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : R.R.Kale
+     PDF   : R.R.Kale
+     Voucher (JSON) : 22
+     PDF Page       : 1
+
+ 14. ~ FUZZY MATCH  (Score: 97.87%)
+     JSON  : Saiprasad MSS Ltd,Karve
+     PDF   : Saiprasad MSS Ltd, Karve
+     Voucher (JSON) : 23
+     PDF Page       : 1
+
+ 15. ~ FUZZY MATCH  (Score: 98.31%)
+     JSON  : Pratap Yashwant Kumbhar,Perle
+     PDF   : Pratap Yashwant Kumbhar, Perle
+     Voucher (JSON) : 24
+     PDF Page       : 1
+
+ 16. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shubham Balasaheb Gaikwad
+     PDF   : Shubham Balasaheb Gaikwad
+     Voucher (JSON) : 25
+     PDF Page       : 2
+
+ 17. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vicky Mahesh Aargade
+     PDF   : Vicky Mahesh Aargade
+     Voucher (JSON) : 26
+     PDF Page       : 2
+
+ 18. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Maharashtra MSS Ltd Karad
+     PDF   : Maharashtra MSS Ltd Karad
+     Voucher (JSON) : 27
+     PDF Page       : 2
+
+ 19. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Saikrupa Mss Ltd, Hajarmachi
+     PDF   : Saikrupa Mss Ltd, Hajarmachi
+     Voucher (JSON) : 28
+     PDF Page       : 2
+
+ 20. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Pratik Ashok Jadhav
+     PDF   : Pratik Ashok Jadhav
+     Voucher (JSON) : 29
+     PDF Page       : 2
+
+ 21. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Piyush Sanjayrao More
+     PDF   : Piyush Sanjayrao More
+     Voucher (JSON) : 30
+     PDF Page       : 2
+
+ 22. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : V.J.Yadav
+     PDF   : V.J.Yadav
+     Voucher (JSON) : 31
+     PDF Page       : 2
+
+ 23. ~ FUZZY MATCH  (Score: 97.96%)
+     JSON  : Ekvira Mss Ltd,Pisalwadi
+     PDF   : Ekvira Mss Ltd, Pisalwadi
+     Voucher (JSON) : 32
+     PDF Page       : 2
+
+ 24. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Dadaso Shankarrao Patil, Vihe
+     PDF   : Dadaso Shankarrao Patil,  Vihe
+     Voucher (JSON) : 33
+     PDF Page       : 2
+
+ 25. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Dadaso Shankarrao Patil, Vihe
+     PDF   : Dadaso Shankarrao Patil,  Vihe
+     Voucher (JSON) : 34
+     PDF Page       : 2
+
+ 26. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : T & T Infra Pvt Ltd Pune
+     PDF   : T & T Infra Pvt Ltd Pune
+     Voucher (JSON) : 35
+     PDF Page       : 2
+
+ 27. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vijaysinh Suvarnasing Patil
+     PDF   : Vijaysinh Suvarnasing Patil
+     Voucher (JSON) : 36
+     PDF Page       : 2
+
+ 28. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amol Shrirang Patil
+     PDF   : Amol Shrirang Patil
+     Voucher (JSON) : 37
+     PDF Page       : 2
+
+ 29. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Harshvardhan Vishwasrao Thorat
+     PDF   : Harshvardhan Vishwasrao Thorat
+     Voucher (JSON) : 38
+     PDF Page       : 2
+
+ 30. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amit Enterprises karad
+     PDF   : Amit Enterprises karad
+     Voucher (JSON) : 39
+     PDF Page       : 2
+
+ 31. ~ FUZZY MATCH  (Score: 98.31%)
+     JSON  : Hanuman Ganesh Mss Ltd,Helwak
+     PDF   : Hanuman Ganesh Mss Ltd,  Helwak
+     Voucher (JSON) : 41
+     PDF Page       : 3
+
+ 32. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Siddharath Hanuman Kulkarni
+     PDF   : Siddharath Hanuman Kulkarni
+     Voucher (JSON) : 42
+     PDF Page       : 3
+
+ 33. ~ FUZZY MATCH  (Score: 96.77%)
+     JSON  : K.M.Kanhere,Wai
+     PDF   : K.M.Kanhere,  Wai
+     Voucher (JSON) : 43
+     PDF Page       : 1
+
+ 34. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shivratan Mss Ltd, Wathar
+     PDF   : Shivratan Mss Ltd, Wathar
+     Voucher (JSON) : 44
+     PDF Page       : 3
+
+ 35. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Aditya Ashok Pol
+     PDF   : Aditya Ashok Pol
+     Voucher (JSON) : 45
+     PDF Page       : 3
+
+ 36. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Mangalshyam Construction Wai
+     PDF   : Mangalshyam Construction Wai
+     Voucher (JSON) : 46
+     PDF Page       : 3
+
+ 37. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vijayraje Madhukar Desai
+     PDF   : Vijayraje Madhukar Desai
+     Voucher (JSON) : 47
+     PDF Page       : 3
+
+ 38. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vijayraje Madhukar Desai
+     PDF   : Vijayraje Madhukar Desai
+     Voucher (JSON) : 48
+     PDF Page       : 3
+
+ 39. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vijayraje Madhukar Desai
+     PDF   : Vijayraje Madhukar Desai
+     Voucher (JSON) : 49
+     PDF Page       : 3
+
+ 40. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ambamata MSS Ltd, Masur
+     PDF   : Ambamata MSS Ltd, Masur
+     Voucher (JSON) : 50
+     PDF Page       : 3
+
+ 41. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : R.V.More
+     PDF   : R.V.More
+     Voucher (JSON) : 51
+     PDF Page       : 3
+
+ 42. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : R.V.More
+     PDF   : R.V.More
+     Voucher (JSON) : 52
+     PDF Page       : 3
+
+ 43. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shriram MSS Ltd Bhilar
+     PDF   : Shriram MSS Ltd Bhilar
+     Voucher (JSON) : 53
+     PDF Page       : 3
+
+ 44. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shriram MSS Ltd Bhilar
+     PDF   : Shriram MSS Ltd Bhilar
+     Voucher (JSON) : 54
+     PDF Page       : 3
+
+ 45. ~ FUZZY MATCH  (Score: 97.87%)
+     JSON  : Saiprasad MSS Ltd,Karve
+     PDF   : Saiprasad MSS Ltd, Karve
+     Voucher (JSON) : 55
+     PDF Page       : 1
+
+ 46. ~ FUZZY MATCH  (Score: 97.87%)
+     JSON  : Saiprasad MSS Ltd,Karve
+     PDF   : Saiprasad MSS Ltd, Karve
+     Voucher (JSON) : 56
+     PDF Page       : 1
+
+ 47. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shriram MSS Ltd Bhilar
+     PDF   : Shriram MSS Ltd Bhilar
+     Voucher (JSON) : 57
+     PDF Page       : 3
+
+ 48. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shriram MSS Ltd Bhilar
+     PDF   : Shriram MSS Ltd Bhilar
+     Voucher (JSON) : 58
+     PDF Page       : 3
+
+ 49. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shriram MSS Ltd Bhilar
+     PDF   : Shriram MSS Ltd Bhilar
+     Voucher (JSON) : 59
+     PDF Page       : 3
+
+ 50. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Balaji Magasvargiy MSS Ltd Padali Kese
+     PDF   : Balaji Magasvargiy MSS Ltd Padali Kese
+     Voucher (JSON) : 60
+     PDF Page       : 1
+
+ 51. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Balaji Magasvargiy MSS Ltd Padali Kese
+     PDF   : Balaji Magasvargiy MSS Ltd Padali Kese
+     Voucher (JSON) : 61
+     PDF Page       : 1
+
+ 52. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sanjay Vasantrao Mandhare
+     PDF   : Sanjay Vasantrao Mandhare
+     Voucher (JSON) : 63
+     PDF Page       : 4
+
+ 53. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ajitkumar Madan Shinde
+     PDF   : Ajitkumar Madan Shinde
+     Voucher (JSON) : 64
+     PDF Page       : 4
+
+ 54. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Balaji Mss Ltd, Karad
+     PDF   : Balaji Mss Ltd, Karad
+     Voucher (JSON) : 65
+     PDF Page       : 4
+
+ 55. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amol Nathuram Yadav
+     PDF   : Amol Nathuram Yadav
+     Voucher (JSON) : 66
+     PDF Page       : 4
+
+ 56. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amit Vijay Gavhane
+     PDF   : Amit Vijay Gavhane
+     Voucher (JSON) : 67
+     PDF Page       : 4
+
+ 57. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sudhir Naykwadi
+     PDF   : Sudhir Naykwadi
+     Voucher (JSON) : 68
+     PDF Page       : 4
+
+ 58. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rohan Sandip Kolekar
+     PDF   : Rohan Sandip Kolekar
+     Voucher (JSON) : 69
+     PDF Page       : 4
+
+ 59. ~ FUZZY MATCH  (Score: 98.31%)
+     JSON  : Utkarsh Mss Ltd,Angapurvandan
+     PDF   : Utkarsh Mss Ltd, Angapurvandan
+     Voucher (JSON) : 70
+     PDF Page       : 4
+
+ 60. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sanrachana Structural Strengthening Pvt Ltd
+     PDF   : Sanrachana Structural Strengthening Pvt Ltd
+     Voucher (JSON) : 71
+     PDF Page       : 5
+
+ 61. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amar Mss Ltd, Satara
+     PDF   : Amar Mss Ltd, Satara
+     Voucher (JSON) : 72
+     PDF Page       : 5
+
+ 62. ~ FUZZY MATCH  (Score: 96.97%)
+     JSON  : T.V.Joshi,Satara
+     PDF   : T.V.Joshi, Satara
+     Voucher (JSON) : 73
+     PDF Page       : 5
+
+ 63. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Atul Shashikant Ghule
+     PDF   : Atul Shashikant Ghule
+     Voucher (JSON) : 74
+     PDF Page       : 5
+
+ 64. ~ FUZZY MATCH  (Score: 97.96%)
+     JSON  : Ganesh M.Bhosale,Bavdhan
+     PDF   : Ganesh M.Bhosale, Bavdhan
+     Voucher (JSON) : 75
+     PDF Page       : 5
+
+ 65. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Umarani Constructions, Satara
+     PDF   : Umarani Constructions, Satara
+     Voucher (JSON) : 76
+     PDF Page       : 5
+
+ 66. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Umarani Constructions, Satara
+     PDF   : Umarani Constructions, Satara
+     Voucher (JSON) : 77
+     PDF Page       : 5
+
+ 67. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shankar Parsuram More
+     PDF   : Shankar Parsuram More
+     Voucher (JSON) : 78
+     PDF Page       : 5
+
+ 68. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shankar Parsuram More
+     PDF   : Shankar Parsuram More
+     Voucher (JSON) : 79
+     PDF Page       : 5
+
+ 69. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shankar Parsuram More
+     PDF   : Shankar Parsuram More
+     Voucher (JSON) : 80
+     PDF Page       : 5
+
+ 70. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shankar Parsuram More
+     PDF   : Shankar Parsuram More
+     Voucher (JSON) : 81
+     PDF Page       : 5
+
+ 71. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Irfan Shakil Mulla
+     PDF   : Irfan Shakil Mulla
+     Voucher (JSON) : 82
+     PDF Page       : 5
+
+ 72. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Swapnil Sanjay Bhilare
+     PDF   : Swapnil Sanjay Bhilare
+     Voucher (JSON) : 83
+     PDF Page       : 5
+
+ 73. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rahul M.Waydande
+     PDF   : Rahul M.Waydande
+     Voucher (JSON) : 84
+     PDF Page       : 5
+
+ 74. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amarsingh R.Chavan
+     PDF   : Amarsingh R.Chavan
+     Voucher (JSON) : 85
+     PDF Page       : 5
+
+ 75. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sanjeev Babanrao Jadhav
+     PDF   : Sanjeev Babanrao Jadhav
+     Voucher (JSON) : 86
+     PDF Page       : 6
+
+ 76. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : The Raikon Contructions, Pune
+     PDF   : The Raikon Contructions, Pune
+     Voucher (JSON) : 87
+     PDF Page       : 6
+
+ 77. ~ FUZZY MATCH  (Score: 97.56%)
+     JSON  : Ganesh Const.,Kapasa
+     PDF   : Ganesh Const., Kapasa
+     Voucher (JSON) : 88
+     PDF Page       : 6
+
+ 78. ~ FUZZY MATCH  (Score: 87.50%)
+     JSON  : Sameer U Mulla
+     PDF   : Sameer U Mulla 68A
+     Voucher (JSON) : 89
+     PDF Page       : 6
+
+ 79. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Maharashtra MSS Ltd Karad
+     PDF   : Maharashtra MSS Ltd Karad
+     Voucher (JSON) : 90
+     PDF Page       : 2
+
+ 80. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sanjay Yashwant Pawar
+     PDF   : Sanjay Yashwant Pawar
+     Voucher (JSON) : 91
+     PDF Page       : 6
+
+ 81. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Balaji Magasvargiy MSS Ltd Padali Kese
+     PDF   : Balaji Magasvargiy MSS Ltd Padali Kese
+     Voucher (JSON) : 92
+     PDF Page       : 1
+
+ 82. ~ FUZZY MATCH  (Score: 96.97%)
+     JSON  : A.H.Chavan,Perle
+     PDF   : A.H.Chavan, Perle
+     Voucher (JSON) : 93
+     PDF Page       : 6
+
+ 83. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Saish MSS Ltd, Satara
+     PDF   : Saish MSS Ltd, Satara
+     Voucher (JSON) : 94
+     PDF Page       : 6
+
+ 84. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amar Mss Ltd, Satara
+     PDF   : Amar Mss Ltd, Satara
+     Voucher (JSON) : 95
+     PDF Page       : 5
+
+ 85. ~ FUZZY MATCH  (Score: 98.31%)
+     JSON  : Utkarsh Mss Ltd,Angapurvandan
+     PDF   : Utkarsh Mss Ltd, Angapurvandan
+     Voucher (JSON) : 96
+     PDF Page       : 4
+
+ 86. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Abhijeet Mahadev Maskar
+     PDF   : Abhijeet Mahadev Maskar
+     Voucher (JSON) : 97
+     PDF Page       : 6
+
+ 87. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sanjay Vasantrao Mandhare
+     PDF   : Sanjay Vasantrao Mandhare
+     Voucher (JSON) : 98
+     PDF Page       : 4
+
+ 88. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Balaji Magasvargiy MSS Ltd Padali Kese
+     PDF   : Balaji Magasvargiy MSS Ltd Padali Kese
+     Voucher (JSON) : 99
+     PDF Page       : 1
+
+ 89. ~ FUZZY MATCH  (Score: 97.30%)
+     JSON  : S.U.Patil,Islampur
+     PDF   : S.U.Patil, Islampur
+     Voucher (JSON) : 100
+     PDF Page       : 6
+
+ 90. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Akshay Sunil Gaikwad
+     PDF   : Akshay Sunil Gaikwad
+     Voucher (JSON) : 101
+     PDF Page       : 7
+
+ 91. ~ FUZZY MATCH  (Score: 97.30%)
+     JSON  : S.U.Patil,Islampur
+     PDF   : S.U.Patil, Islampur
+     Voucher (JSON) : 102
+     PDF Page       : 6
+
+ 92. ~ FUZZY MATCH  (Score: 97.30%)
+     JSON  : S.U.Patil,Islampur
+     PDF   : S.U.Patil, Islampur
+     Voucher (JSON) : 103
+     PDF Page       : 6
+
+ 93. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ajinkya Arun Jadhav
+     PDF   : Ajinkya Arun Jadhav
+     Voucher (JSON) : 104
+     PDF Page       : 7
+
+ 94. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ajinkya Arun Jadhav
+     PDF   : Ajinkya Arun Jadhav
+     Voucher (JSON) : 105
+     PDF Page       : 7
+
+ 95. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amit Vijay Gavhane
+     PDF   : Amit Vijay Gavhane
+     Voucher (JSON) : 106
+     PDF Page       : 4
+
+ 96. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rohan Sandip Kolekar
+     PDF   : Rohan Sandip Kolekar
+     Voucher (JSON) : 107
+     PDF Page       : 4
+
+ 97. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : R.D.Shirke
+     PDF   : R.D.Shirke
+     Voucher (JSON) : 108
+     PDF Page       : 7
+
+ 98. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ruturaj Narayan Patil
+     PDF   : Ruturaj Narayan Patil
+     Voucher (JSON) : 109
+     PDF Page       : 7
+
+ 99. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Balaji Magasvargiy MSS Ltd Padali Kese
+     PDF   : Balaji Magasvargiy MSS Ltd Padali Kese
+     Voucher (JSON) : 110
+     PDF Page       : 1
+
+100. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ganesh MSS Ltd Kusur
+     PDF   : Ganesh MSS Ltd Kusur
+     Voucher (JSON) : 111
+     PDF Page       : 7
+
+101. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rushikesh B. Deshmukh
+     PDF   : Rushikesh B. Deshmukh
+     Voucher (JSON) : 112
+     PDF Page       : 7
+
+102. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Kiran P.Dashvant
+     PDF   : Kiran P.Dashvant
+     Voucher (JSON) : 113
+     PDF Page       : 7
+
+103. ~ FUZZY MATCH  (Score: 97.96%)
+     JSON  : KKC Construction , Satara
+     PDF   : KKC Construction, Satara
+     Voucher (JSON) : 114
+     PDF Page       : 7
+
+104. ~ FUZZY MATCH  (Score: 83.33%)
+     JSON  : Jaybhavani MSS Ltd,Satara
+     PDF   : Kalyani Mss Ltd, Satara
+     Voucher (JSON) : 115
+     PDF Page       : 14
+
+105. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Suraj Gangaram Pawar
+     PDF   : Suraj Gangaram Pawar
+     Voucher (JSON) : 116
+     PDF Page       : 8
+
+106. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Gaurav Arun Shinde
+     PDF   : Gaurav Arun Shinde
+     Voucher (JSON) : 117
+     PDF Page       : 8
+
+107. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Pritisangam Mss Ltd, Karad
+     PDF   : Pritisangam Mss Ltd, Karad
+     Voucher (JSON) : 118
+     PDF Page       : 8
+
+108. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Kiran P.Dashvant
+     PDF   : Kiran P.Dashvant
+     Voucher (JSON) : 119
+     PDF Page       : 7
+
+109. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Akshay Sunil Gaikwad
+     PDF   : Akshay Sunil Gaikwad
+     Voucher (JSON) : 120
+     PDF Page       : 7
+
+110. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Tushar Tanaji Chalke
+     PDF   : Tushar Tanaji Chalke
+     Voucher (JSON) : 121
+     PDF Page       : 1
+
+111. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Yogeshwar Mss Ltd Satara
+     PDF   : Yogeshwar Mss Ltd Satara
+     Voucher (JSON) : 122
+     PDF Page       : 8
+
+112. ~ FUZZY MATCH  (Score: 98.31%)
+     JSON  : Utkarsh Mss Ltd,Angapurvandan
+     PDF   : Utkarsh Mss Ltd, Angapurvandan
+     Voucher (JSON) : 123
+     PDF Page       : 4
+
+113. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Tushar Tanaji Chalke
+     PDF   : Tushar Tanaji Chalke
+     Voucher (JSON) : 124
+     PDF Page       : 1
+
+114. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Tushar Tanaji Chalke
+     PDF   : Tushar Tanaji Chalke
+     Voucher (JSON) : 125
+     PDF Page       : 1
+
+115. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : A.R.Mohite Const., Patan
+     PDF   : A.R.Mohite Const., Patan
+     Voucher (JSON) : 126
+     PDF Page       : 8
+
+116. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Siddhanath Mss Ltd, Satara
+     PDF   : Siddhanath Mss Ltd, Satara
+     Voucher (JSON) : 127
+     PDF Page       : 8
+
+117. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Siddhanath Mss Ltd, Satara
+     PDF   : Siddhanath Mss Ltd, Satara
+     Voucher (JSON) : 128
+     PDF Page       : 8
+
+118. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Yogeshwar Mss Ltd Satara
+     PDF   : Yogeshwar Mss Ltd Satara
+     Voucher (JSON) : 129
+     PDF Page       : 8
+
+119. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Chetna Const., Satara
+     PDF   : Chetna Const., Satara
+     Voucher (JSON) : 130
+     PDF Page       : 8
+
+120. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shamrao Dagadu Kale
+     PDF   : Shamrao Dagadu Kale
+     Voucher (JSON) : 131
+     PDF Page       : 9
+
+121. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amit Vijay Gavhane
+     PDF   : Amit Vijay Gavhane
+     Voucher (JSON) : 132
+     PDF Page       : 4
+
+122. ~ FUZZY MATCH  (Score: 98.25%)
+     JSON  : Siddharth MSS Ltd,Karandwadi
+     PDF   : Siddharth MSS Ltd, Karandwadi
+     Voucher (JSON) : 133
+     PDF Page       : 1
+
+123. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Mahesh Patil and Co.
+     PDF   : Mahesh Patil and Co.
+     Voucher (JSON) : 134
+     PDF Page       : 9
+
+124. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Abhijeet Madan Nanaware
+     PDF   : Abhijeet Madan Nanaware
+     Voucher (JSON) : 135
+     PDF Page       : 9
+
+125. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : R.C.Umbarkar
+     PDF   : R.C.Umbarkar
+     Voucher (JSON) : 136
+     PDF Page       : 9
+
+126. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Dattamala Mss Ltd, Satara
+     PDF   : Dattamala Mss Ltd, Satara
+     Voucher (JSON) : 137
+     PDF Page       : 9
+
+127. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Dattamala Mss Ltd, Satara
+     PDF   : Dattamala Mss Ltd, Satara
+     Voucher (JSON) : 138
+     PDF Page       : 9
+
+128. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vithai Mauli Mss Ltd, Koynanagar
+     PDF   : Vithai Mauli Mss Ltd, Koynanagar
+     Voucher (JSON) : 139
+     PDF Page       : 9
+
+129. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Pratap Yashwant Kumbhar, Perle
+     PDF   : Pratap Yashwant Kumbhar, Perle
+     Voucher (JSON) : 140
+     PDF Page       : 1
+
+130. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Mohsin Shabbir Bhaldar
+     PDF   : Mohsin Shabbir Bhaldar
+     Voucher (JSON) : 141
+     PDF Page       : 9
+
+131. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Nikhil Avinash Dhere
+     PDF   : Nikhil Avinash Dhere
+     Voucher (JSON) : 142
+     PDF Page       : 9
+
+132. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Suraj Mahadev Bhanage
+     PDF   : Suraj Mahadev Bhanage
+     Voucher (JSON) : 143
+     PDF Page       : 9
+
+133. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Nandkumar Construction Satara
+     PDF   : Nandkumar Construction Satara
+     Voucher (JSON) : 144
+     PDF Page       : 9
+
+134. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : R.C.Umbarkar
+     PDF   : R.C.Umbarkar
+     Voucher (JSON) : 145
+     PDF Page       : 9
+
+135. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Yogeshwar Mss Ltd, Satara
+     PDF   : Yogeshwar Mss Ltd, Satara
+     Voucher (JSON) : 146
+     PDF Page       : 10
+
+136. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Avinash Ramchandra Hol
+     PDF   : Avinash Ramchandra Hol
+     Voucher (JSON) : 147
+     PDF Page       : 10
+
+137. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Avinash Ramchandra Hol
+     PDF   : Avinash Ramchandra Hol
+     Voucher (JSON) : 148
+     PDF Page       : 10
+
+138. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Avinash Ramchandra Hol
+     PDF   : Avinash Ramchandra Hol
+     Voucher (JSON) : 149
+     PDF Page       : 10
+
+139. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sohan V.Dudhal
+     PDF   : Sohan V.Dudhal
+     Voucher (JSON) : 150
+     PDF Page       : 10
+
+140. ~ FUZZY MATCH  (Score: 97.78%)
+     JSON  : Shravani Mss Ltd,Ashte
+     PDF   : Shravani Mss Ltd, Ashte
+     Voucher (JSON) : 151
+     PDF Page       : 10
+
+141. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rajvardhan Udaysinh Chavan
+     PDF   : Rajvardhan Udaysinh Chavan
+     Voucher (JSON) : 152
+     PDF Page       : 10
+
+142. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Dilip Y.Patil
+     PDF   : Dilip Y.Patil
+     Voucher (JSON) : 153
+     PDF Page       : 1
+
+143. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ashoka MSS Ltd, Uchat Mahabaleshwar
+     PDF   : Ashoka MSS Ltd, Uchat Mahabaleshwar
+     Voucher (JSON) : 154
+     PDF Page       : 10
+
+144. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Meruling MSS Ltd, Narafdeo
+     PDF   : Meruling MSS Ltd, Narafdeo
+     Voucher (JSON) : 155
+     PDF Page       : 10
+
+145. ~ FUZZY MATCH  (Score: 98.31%)
+     JSON  : Balbhim MSS Ltd Madhwapurwadi
+     PDF   : Balbhim MSS Ltd ,Madhwapurwadi
+     Voucher (JSON) : 156
+     PDF Page       : 10
+
+146. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Snehal Amar More
+     PDF   : Snehal Amar More
+     Voucher (JSON) : 157
+     PDF Page       : 10
+
+147. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vithai Mauli Mss Ltd, Koynanagar
+     PDF   : Vithai Mauli Mss Ltd, Koynanagar
+     Voucher (JSON) : 158
+     PDF Page       : 9
+
+148. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Kiran P.Dashvant
+     PDF   : Kiran P.Dashvant
+     Voucher (JSON) : 159
+     PDF Page       : 7
+
+149. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Kiran P.Dashvant
+     PDF   : Kiran P.Dashvant
+     Voucher (JSON) : 160
+     PDF Page       : 7
+
+150. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rajendra Shivaji Kale
+     PDF   : Rajendra Shivaji Kale
+     Voucher (JSON) : 161
+     PDF Page       : 11
+
+151. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rohit Dattatray Mandhare
+     PDF   : Rohit Dattatray Mandhare
+     Voucher (JSON) : 162
+     PDF Page       : 11
+
+152. ~ FUZZY MATCH  (Score: 98.25%)
+     JSON  : Siddharth MSS Ltd,Karandwadi
+     PDF   : Siddharth MSS Ltd, Karandwadi
+     Voucher (JSON) : 163
+     PDF Page       : 1
+
+153. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : H.D.Ghorpade
+     PDF   : H.D.Ghorpade
+     Voucher (JSON) : 164
+     PDF Page       : 11
+
+154. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : V.D.Chavan
+     PDF   : V.D.Chavan
+     Voucher (JSON) : 165
+     PDF Page       : 11
+
+155. ~ FUZZY MATCH  (Score: 97.96%)
+     JSON  : Ratnaprabha Const.,Asale
+     PDF   : Ratnaprabha Const.,  Asale
+     Voucher (JSON) : 166
+     PDF Page       : 11
+
+156. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shivtej Ravindra Shinde
+     PDF   : Shivtej Ravindra Shinde
+     Voucher (JSON) : 167
+     PDF Page       : 11
+
+157. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sohan V.Dudhal
+     PDF   : Sohan V.Dudhal
+     Voucher (JSON) : 168
+     PDF Page       : 10
+
+158. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : V.D.Chavan
+     PDF   : V.D.Chavan
+     Voucher (JSON) : 169
+     PDF Page       : 11
+
+159. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shivtej Ravindra Shinde
+     PDF   : Shivtej Ravindra Shinde
+     Voucher (JSON) : 170
+     PDF Page       : 11
+
+160. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : V.D.Chavan
+     PDF   : V.D.Chavan
+     Voucher (JSON) : 171
+     PDF Page       : 11
+
+161. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : V.D.Chavan
+     PDF   : V.D.Chavan
+     Voucher (JSON) : 172
+     PDF Page       : 11
+
+162. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : V.D.Chavan
+     PDF   : V.D.Chavan
+     Voucher (JSON) : 173
+     PDF Page       : 11
+
+163. ~ FUZZY MATCH  (Score: 97.78%)
+     JSON  : Shravani Mss Ltd,Ashte
+     PDF   : Shravani Mss Ltd, Ashte
+     Voucher (JSON) : 174
+     PDF Page       : 10
+
+164. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : V.D.Chavan
+     PDF   : V.D.Chavan
+     Voucher (JSON) : 175
+     PDF Page       : 11
+
+165. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Shivtej Ravindra Shinde
+     PDF   : Shivtej Ravindra Shinde
+     Voucher (JSON) : 176
+     PDF Page       : 11
+
+166. ~ FUZZY MATCH  (Score: 97.56%)
+     JSON  : Krishna MSS Ltd,Gove
+     PDF   : Krishna MSS Ltd, Gove
+     Voucher (JSON) : 177
+     PDF Page       : 12
+
+167. ~ FUZZY MATCH  (Score: 97.30%)
+     JSON  : S.U.Patil,Islampur
+     PDF   : S.U.Patil, Islampur
+     Voucher (JSON) : 178
+     PDF Page       : 6
+
+168. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Datta Digamber MSS Ltd Badewadi
+     PDF   : Datta Digamber MSs Ltd Badewadi
+     Voucher (JSON) : 179
+     PDF Page       : 12
+
+169. ~ FUZZY MATCH  (Score: 98.41%)
+     JSON  : Sumitraraje MSS Ltd,Dhangarwadi
+     PDF   : Sumitraraje MSS Ltd, Dhangarwadi
+     Voucher (JSON) : 180
+     PDF Page       : 12
+
+170. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ashoka MSS Ltd, Uchat Mahabaleshwar
+     PDF   : Ashoka MSS Ltd, Uchat Mahabaleshwar
+     Voucher (JSON) : 181
+     PDF Page       : 10
+
+171. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rohan Dhanaji Pawar
+     PDF   : Rohan Dhanaji Pawar
+     Voucher (JSON) : 182
+     PDF Page       : 12
+
+172. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sohan V.Dudhal
+     PDF   : Sohan V.Dudhal
+     Voucher (JSON) : 183
+     PDF Page       : 10
+
+173. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ganesh MSS Ltd Kusur
+     PDF   : Ganesh MSS Ltd Kusur
+     Voucher (JSON) : 184
+     PDF Page       : 7
+
+174. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Nikhil Bhiku Shingate
+     PDF   : Nikhil Bhiku Shingate
+     Voucher (JSON) : 185
+     PDF Page       : 12
+
+175. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Datta Digamber MSS Ltd Badewadi
+     PDF   : Datta Digamber MSs Ltd Badewadi
+     Voucher (JSON) : 186
+     PDF Page       : 12
+
+176. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ashoka MSS Ltd, Uchat Mahabaleshwar
+     PDF   : Ashoka MSS Ltd, Uchat Mahabaleshwar
+     Voucher (JSON) : 187
+     PDF Page       : 10
+
+177. ~ FUZZY MATCH  (Score: 98.51%)
+     JSON  : Janaimalai MSS Ltd,Pateshwarnagar
+     PDF   : Janaimalai MSS Ltd, Pateshwarnagar
+     Voucher (JSON) : 188
+     PDF Page       : 12
+
+178. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Jaydatta Mss Itd, Goshatwadi
+     PDF   : Jaydatta Mss Itd, Goshatwadi
+     Voucher (JSON) : 189
+     PDF Page       : 1
+
+179. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vithai Mauli Mss Ltd, Koynanagar
+     PDF   : Vithai Mauli Mss Ltd, Koynanagar
+     Voucher (JSON) : 190
+     PDF Page       : 9
+
+180. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rajvardhan Udaysinh Chavan
+     PDF   : Rajvardhan Udaysinh Chavan
+     Voucher (JSON) : 191
+     PDF Page       : 10
+
+181. ~ FUZZY MATCH  (Score: 96.43%)
+     JSON  : Jaydatta Mss ltd, Goshatwadi
+     PDF   : Jaydatta Mss Itd, Goshatwadi
+     Voucher (JSON) : 192
+     PDF Page       : 1
+
+182. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Dilip Y.Patil
+     PDF   : Dilip Y.Patil
+     Voucher (JSON) : 193
+     PDF Page       : 1
+
+183. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Dilip Y.Patil
+     PDF   : Dilip Y.Patil
+     Voucher (JSON) : 194
+     PDF Page       : 1
+
+184. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Snehal Amar More
+     PDF   : Snehal Amar More
+     Voucher (JSON) : 195
+     PDF Page       : 10
+
+185. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amol Shrirang Patil
+     PDF   : Amol Shrirang Patil
+     Voucher (JSON) : 196
+     PDF Page       : 2
+
+186. ~ FUZZY MATCH  (Score: 98.51%)
+     JSON  : Janaimalai MSS Ltd,Pateshwarnagar
+     PDF   : Janaimalai MSS Ltd, Pateshwarnagar
+     Voucher (JSON) : 197
+     PDF Page       : 12
+
+187. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amit Vijay Gavhane
+     PDF   : Amit Vijay Gavhane
+     Voucher (JSON) : 198
+     PDF Page       : 4
+
+188. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : R.C.Umbarkar
+     PDF   : R.C.Umbarkar
+     Voucher (JSON) : 199
+     PDF Page       : 9
+
+189. ~ FUZZY MATCH  (Score: 98.31%)
+     JSON  : Vardhanimata MSS Ltd,Chinchni
+     PDF   : Vardhanimata MSS Ltd,  Chinchni
+     Voucher (JSON) : 200
+     PDF Page       : 13
+
+190. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sanjay Mss Ltd, Satara
+     PDF   : Sanjay Mss Ltd, Satara
+     Voucher (JSON) : 201
+     PDF Page       : 13
+
+191. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Siddhanath Mss Ltd, Satara
+     PDF   : Siddhanath Mss Ltd, Satara
+     Voucher (JSON) : 202
+     PDF Page       : 8
+
+192. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Durvankur MSS Ltd, Vangal
+     PDF   : Durvankur MSS Ltd,  Vangal
+     Voucher (JSON) : 203
+     PDF Page       : 13
+
+193. ~ FUZZY MATCH  (Score: 98.31%)
+     JSON  : Balbhim MSS Ltd Madhwapurwadi
+     PDF   : Balbhim MSS Ltd ,Madhwapurwadi
+     Voucher (JSON) : 204
+     PDF Page       : 10
+
+194. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Janai Malai MSS Ltd Kodoli
+     PDF   : Janai Malai MSS Ltd Kodoli
+     Voucher (JSON) : 205
+     PDF Page       : 13
+
+195. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Adwait Milind Jadhav- Patil
+     PDF   : Adwait Milind Jadhav- Patil
+     Voucher (JSON) : 206
+     PDF Page       : 14
+
+196. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Matoshri Mss Ltd, Bhuinj
+     PDF   : Matoshri Mss Ltd, Bhuinj
+     Voucher (JSON) : 207
+     PDF Page       : 14
+
+197. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Amit Vijay Gavhane
+     PDF   : Amit Vijay Gavhane
+     Voucher (JSON) : 208
+     PDF Page       : 4
+
+198. ~ FUZZY MATCH  (Score: 94.74%)
+     JSON  : Vaibhav Vilas Pawar
+     PDF   : Vaibhay Vilas Pawar
+     Voucher (JSON) : 209
+     PDF Page       : 14
+
+199. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Annasaheb Tanaji Pawar
+     PDF   : Annasaheb Tanaji Pawar
+     Voucher (JSON) : 210
+     PDF Page       : 14
+
+200. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Balbhim MSS Ltd ,Madhwapurwadi
+     PDF   : Balbhim MSS Ltd ,Madhwapurwadi
+     Voucher (JSON) : 211
+     PDF Page       : 10
+
+201. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Navnath Arjun Walekar
+     PDF   : Navnath Arjun Walekar
+     Voucher (JSON) : 212
+     PDF Page       : 14
+
+202. ~ FUZZY MATCH  (Score: 96.97%)
+     JSON  : S.L.Patil,Goware
+     PDF   : S.L.Patil, Goware
+     Voucher (JSON) : 213
+     PDF Page       : 14
+
+203. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Pranav Bhimrao Dubal.
+     PDF   : Pranav Bhimrao Dubal.
+     Voucher (JSON) : 214
+     PDF Page       : 14
+
+204. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Kalyani Mss Ltd, Satara
+     PDF   : Kalyani Mss Ltd, Satara
+     Voucher (JSON) : 215
+     PDF Page       : 14
+
+205. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Mangalshyam Construction Wai
+     PDF   : Mangalshyam Construction Wai
+     Voucher (JSON) : 216
+     PDF Page       : 3
+
+206. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ganesh Bharat Gupta
+     PDF   : Ganesh Bharat Gupta
+     Voucher (JSON) : 217
+     PDF Page       : 14
+
+207. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Adarsh MSS Ltd Karad
+     PDF   : Adarsh MSS Ltd Karad
+     Voucher (JSON) : 218
+     PDF Page       : 14
+
+208. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Maharashtra MSS Ltd Karad
+     PDF   : Maharashtra MSS Ltd Karad
+     Voucher (JSON) : 219
+     PDF Page       : 2
+
+209. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : V.T.Shelar
+     PDF   : V.T.Shelar
+     Voucher (JSON) : 220
+     PDF Page       : 14
+
+210. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rohit Dadaso Pawar
+     PDF   : Rohit Dadaso Pawar
+     Voucher (JSON) : 221
+     PDF Page       : 15
+
+211. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Aniket Abasaheb Pawar
+     PDF   : Aniket Abasaheb Pawar
+     Voucher (JSON) : 222
+     PDF Page       : 15
+
+212. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Aishwarya Sunil Shinde
+     PDF   : Aishwarya Sunil Shinde
+     Voucher (JSON) : 223
+     PDF Page       : 15
+
+213. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vijaysinh Suvarnasing Patil
+     PDF   : Vijaysinh Suvarnasing Patil
+     Voucher (JSON) : 225
+     PDF Page       : 2
+
+214. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : S.B.Dhage
+     PDF   : S.B.Dhage
+     Voucher (JSON) : 229
+     PDF Page       : 15
+
+215. ~ FUZZY MATCH  (Score: 97.96%)
+     JSON  : Ganesh M.Bhosale,Bavdhan
+     PDF   : Ganesh M.Bhosale, Bavdhan
+     Voucher (JSON) : 230
+     PDF Page       : 5
+
+216. ~ FUZZY MATCH  (Score: 97.96%)
+     JSON  : Ganesh M.Bhosale,Bavdhan
+     PDF   : Ganesh M.Bhosale, Bavdhan
+     Voucher (JSON) : 231
+     PDF Page       : 5
+
+217. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sherai MSS Ltd Shere
+     PDF   : Sherai MSS Ltd Shere
+     Voucher (JSON) : 232
+     PDF Page       : 15
+
+218. ~ FUZZY MATCH  (Score: 96.77%)
+     JSON  : .D.Chavan Shere
+     PDF   : I.D.Chavan Shere
+     Voucher (JSON) : 233
+     PDF Page       : 15
+
+219. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : I.D.Chavan Shere
+     PDF   : I.D.Chavan Shere
+     Voucher (JSON) : 234
+     PDF Page       : 15
+
+220. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sherai MSS Ltd Shere
+     PDF   : Sherai MSS Ltd Shere
+     Voucher (JSON) : 235
+     PDF Page       : 15
+
+221. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sherai MSS Ltd Shere
+     PDF   : Sherai MSS Ltd Shere
+     Voucher (JSON) : 236
+     PDF Page       : 15
+
+222. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Kiran Raghunath Bhosekar
+     PDF   : Kiran Raghunath Bhosekar
+     Voucher (JSON) : 237
+     PDF Page       : 15
+
+223. ~ FUZZY MATCH  (Score: 97.96%)
+     JSON  : Ganesh M.Bhosale,Bavdhan
+     PDF   : Ganesh M.Bhosale, Bavdhan
+     Voucher (JSON) : 238
+     PDF Page       : 5
+
+224. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Mangalshyam Construction Wai
+     PDF   : Mangalshyam Construction Wai
+     Voucher (JSON) : 239
+     PDF Page       : 3
+
+225. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Mangalshyam Construction Wai
+     PDF   : Mangalshyam Construction Wai
+     Voucher (JSON) : 240
+     PDF Page       : 3
+
+226. ~ FUZZY MATCH  (Score: 98.41%)
+     JSON  : Sumitraraje MSS Ltd,Dhangarwadi
+     PDF   : Sumitraraje MSS Ltd, Dhangarwadi
+     Voucher (JSON) : 241
+     PDF Page       : 12
+
+227. ~ FUZZY MATCH  (Score: 98.41%)
+     JSON  : Sumitraraje MSS Ltd,Dhangarwadi
+     PDF   : Sumitraraje MSS Ltd, Dhangarwadi
+     Voucher (JSON) : 242
+     PDF Page       : 12
+
+228. ~ FUZZY MATCH  (Score: 97.96%)
+     JSON  : Ganesh M.Bhosale,Bavdhan
+     PDF   : Ganesh M.Bhosale, Bavdhan
+     Voucher (JSON) : 243
+     PDF Page       : 5
+
+229. ~ FUZZY MATCH  (Score: 96.77%)
+     JSON  : K.M.Kanhere,Wai
+     PDF   : K.M.Kanhere,  Wai
+     Voucher (JSON) : 244
+     PDF Page       : 1
+
+230. ~ FUZZY MATCH  (Score: 96.77%)
+     JSON  : K.M.Kanhere,Wai
+     PDF   : K.M.Kanhere,  Wai
+     Voucher (JSON) : 245
+     PDF Page       : 1
+
+231. ~ FUZZY MATCH  (Score: 96.97%)
+     JSON  : S.L.Patil,Goware
+     PDF   : S.L.Patil, Goware
+     Voucher (JSON) : 246
+     PDF Page       : 14
+
+232. ~ FUZZY MATCH  (Score: 97.56%)
+     JSON  : Jitendra Singh,Karad
+     PDF   : Jitendra Singh,  Karad
+     Voucher (JSON) : 247
+     PDF Page       : 16
+
+233. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Annasaheb Tanaji Pawar
+     PDF   : Annasaheb Tanaji Pawar
+     Voucher (JSON) : 248
+     PDF Page       : 14
+
+234. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Yashvardhan Mss Ltd Karad
+     PDF   : Yashvardhan Mss Ltd Karad
+     Voucher (JSON) : 249
+     PDF Page       : 16
+
+235. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Rajiya Construction, Satara
+     PDF   : Rajiya Construction, Satara
+     Voucher (JSON) : 250
+     PDF Page       : 16
+
+236. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Omkar D.Bhandare
+     PDF   : Omkar D.Bhandare
+     Voucher (JSON) : 251
+     PDF Page       : 16
+
+237. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Balbhim MSS Ltd ,Madhwapurwadi
+     PDF   : Balbhim MSS Ltd ,Madhwapurwadi
+     Voucher (JSON) : 252
+     PDF Page       : 10
+
+238. ~ FUZZY MATCH  (Score: 96.97%)
+     JSON  : T.V.Joshi,Satara
+     PDF   : T.V.Joshi, Satara
+     Voucher (JSON) : 253
+     PDF Page       : 5
+
+239. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Kiran P.Dashvant
+     PDF   : Kiran P.Dashvant
+     Voucher (JSON) : 254
+     PDF Page       : 7
+
+240. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vithai Mauli Mss Ltd, Koynanagar
+     PDF   : Vithai Mauli Mss Ltd, Koynanagar
+     Voucher (JSON) : 255
+     PDF Page       : 9
+
+241. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Nilesh Baburao Patil
+     PDF   : Nilesh Baburao Patil
+     Voucher (JSON) : 256
+     PDF Page       : 17
+
+242. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ganesh MSS Ltd Kusur
+     PDF   : Ganesh MSS Ltd Kusur
+     Voucher (JSON) : 257
+     PDF Page       : 7
+
+243. ~ FUZZY MATCH  (Score: 97.96%)
+     JSON  : Ganesh M.Bhosale,Bavdhan
+     PDF   : Ganesh M.Bhosale, Bavdhan
+     Voucher (JSON) : 258
+     PDF Page       : 5
+
+244. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Kiran P.Dashvant
+     PDF   : Kiran P.Dashvant
+     Voucher (JSON) : 259
+     PDF Page       : 7
+
+245. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Mohsin Shabbir Bhaldar
+     PDF   : Mohsin Shabbir Bhaldar
+     Voucher (JSON) : 260
+     PDF Page       : 9
+
+246. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Vinit Sunil Babar
+     PDF   : Vinit Sunil Babar
+     Voucher (JSON) : 261
+     PDF Page       : 17
+
+247. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Somnath Shrimant Tale
+     PDF   : Somnath Shrimant Tale
+     Voucher (JSON) : 262
+     PDF Page       : 17
+
+248. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Digvijay Bhausaheb Shinde
+     PDF   : Digvijay Bhausaheb Shinde
+     Voucher (JSON) : 263
+     PDF Page       : 17
+
+249. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Digvijay Bhausaheb Shinde
+     PDF   : Digvijay Bhausaheb Shinde
+     Voucher (JSON) : 264
+     PDF Page       : 17
+
+250. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Ashish Vilas Chavan
+     PDF   : Ashish Vilas Chavan
+     Voucher (JSON) : 265
+     PDF Page       : 17
+
+251. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Sanjeevani Mss Ltd, Karad
+     PDF   : Sanjeevani Mss Ltd, Karad
+     Voucher (JSON) : 266
+     PDF Page       : 17
+
+252. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Prasad Jalinder Kharat
+     PDF   : Prasad Jalinder Kharat
+     Voucher (JSON) : 294
+     PDF Page       : 17
+
+253. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Safe Water India, Pune
+     PDF   : Safe Water India, Pune
+     Voucher (JSON) : 295
+     PDF Page       : 17
+
+254. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Safe Water India, Pune
+     PDF   : Safe Water India, Pune
+     Voucher (JSON) : 296
+     PDF Page       : 17
+
+255. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : V.T.Shelar
+     PDF   : V.T.Shelar
+     Voucher (JSON) : 297
+     PDF Page       : 14
+
+256. ✓ EXACT MATCH  (Score: 100.00%)
+     JSON  : Univatu India Ltd
+     PDF   : Univatu India Ltd
+     Voucher (JSON) : 302
+     PDF Page       : 1
+
